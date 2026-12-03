@@ -25,3 +25,13 @@ Ceci est une **démonstration mono-navigateur**, sans serveur ni authentificatio
 2. Créer une partie Favori ou Tokar et Favori avec plusieurs manches si souhaité.
 3. Choisir chaque joueur, sélectionner les cases et miser.
 4. Clôturer pour voir les scores et créditer les gains si le résultat est déterminé.
+
+## Graphe des projets (passations possibles)
+
+Mon GitHub est vu comme un graphe : chaque dépôt est un sommet, chaque ligne ci-dessous une arête, c'est-à-dire une **passation possible** (un projet peut passer la main à l'autre ou s'y brancher), pas une dépendance. Le graphe complet est dans [tronc-commun](https://github.com/Doigtman/tronc-commun) (`graphe.json`), avec une [carte visuelle](https://claude.ai/artifact/HRtNoghHWYWujpyvBt3zHp).
+
+| Vers / depuis | Type | Pourquoi |
+|---|---|---|
+| ← [tronc-commun](https://github.com/Doigtman/tronc-commun) | sert | Tronc commun : carte, glossaire, conventions |
+
+Aucune autre passation notée pour l'instant.
